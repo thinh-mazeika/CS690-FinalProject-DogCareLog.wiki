@@ -33,3 +33,11 @@ We create a software that helps Alex and their roommate to track when the last t
 
 ## Use Cases
 * UC1: Record input from Alex and their roommate (HIGH)
+
+## Constraints
+- The UI will be console-based.
+- You have to use dotnet latest version (10 currently)
+
+## Prototype
+
+## Prioritization
