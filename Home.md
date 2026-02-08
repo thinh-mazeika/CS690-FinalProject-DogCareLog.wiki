@@ -204,9 +204,9 @@ We create a software that helps Alex and their roommate to track when the last t
   - [FR10](https://github.com/thinh-mazeika/CS690-FinalProject-DogCareLog/issues/11)
 #### Non-Functional Requirements
 
-- NFR1: Reliability and Data Persistence (File IO): The system shall save all entries to `doglog.txt` immediately upon input using File.AppendAllText() to prevent data loss.
-- **Link**
-  - [NFR1](https://github.com/thinh-mazeika/CS690-FinalProject-DogCareLog/issues/1)
+- [NFR1](https://github.com/thinh-mazeika/CS690-FinalProject-DogCareLog/issues/1): Reliability and Data Persistence (File IO): The system shall save all entries to `doglog.txt` immediately upon input using File.AppendAllText() to prevent data loss.
+- [NFR2](https://github.com/thinh-mazeika/CS690-FinalProject-DogCareLog/issues/12): Usability (Spectre.Control): The interface must use Spectre.Console's Prompt and Table features to make data entry and viewing intuitive and clear, reducing errors when logging.
+- [NFR3](https://github.com/thinh-mazeika/CS690-FinalProject-DogCareLog/issues/13): Performance/Simplicity: The application must load and display log data in under 1 second, as the log file is small (simple text file), ensuring a fast experience.
 
 ## Constraints
 
