@@ -35,8 +35,9 @@ can’t remember how much food is left in the bag at home. They buy a new one an
 Evening
 
 Back home, Alex finds their roommate in the living room, playing with Max. 
-“Did you feed him already?” Alex asks. Their roommate nods, and Alex realizes they fed him this morning too. 
-“We really need to keep track of this,” Alex says, looking at Max happily wagging his tail.
+“Did you feed him already?” Alex asks. Their roommate nods, and Alex realizes they fed him 
+this morning too. “We really need to keep track of this,” Alex says, looking at Max happily 
+wagging his tail.
 ```
 
 ## Business Requirements
