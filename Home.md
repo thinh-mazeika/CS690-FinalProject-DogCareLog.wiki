@@ -95,6 +95,7 @@ We create a software that helps Alex and their roommate to track when the last t
   3. System prompts "Who walked the dog?"
   4. User inputs name
   5. System prompts "How many minutes of walk?"
+  6. User inputs minutes
   6. System saves "Walked for [Duration] minutes at [Time] by [Name]" to `doglog.txt` and displays it on console
 
 - Frequency of use (Walk Dog): 2-3 times daily (high frequency)
