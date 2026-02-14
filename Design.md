@@ -1,3 +1,6 @@
+### Requirements Wiki
+[Requirements](https://github.com/thinh-mazeika/CS690-FinalProject-DogCareLog/wiki/Requirements)
+
 ### Domain Model
   > - Domain model is designed in Visual Paradigm Online and the final pictures put on a wiki page (3 pts)
   > - Domain model has at least 5 elements (class) (3 pts) corresponding to the domain (5pts) [it makes sense for the domain]
