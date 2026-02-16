@@ -68,7 +68,7 @@ We create a software that helps Alex and their roommate to track when the last t
   ```
 
   2. User selects option 1
-  3. System prompts "Who fed the dog?"
+  3. If within 4 hours of last feed, system gives warning. Else, System prompts "Who fed the dog?"
   4. User inputs name
   5. System prompts "How many grams of food?"
   6. User inputs amount
