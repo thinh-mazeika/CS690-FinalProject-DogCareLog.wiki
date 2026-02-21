@@ -216,3 +216,6 @@ We create a software that helps Alex and their roommate to track when the last t
   - High (UC1, UC2, UC3): These are core, daily tasks. If these fail, the dog might not get fed or walked, or the roommate won't know if the dog was already fed.
   - Medium (UC4): This is a convenience feature. The system works without it, but it provides active care (Check If Dog Needs Food).
   - Low (UC5): This is a convenience feature. The system works without it, but it enhances the user experience (View Full Log History).
+
+### Design
+[Design Wiki](https://github.com/thinh-mazeika/CS690-FinalProject-DogCareLog/wiki/Design)
