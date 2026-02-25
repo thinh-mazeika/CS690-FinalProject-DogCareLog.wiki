@@ -24,19 +24,19 @@
 
 ### User Interface Design
 > - UI Design for any UI. This is complementary to the activity diagrams but it might have additional UI features.
-> - **UC1: Feed Dog**: System logs timestamp and user. If within 4 hours of last feed, gives warning.
+> - **UC1: Feed Dog**: System logs timestamp and user. If within 4 hours of last feed, gives warning. `First time` from the UI means when there is no `doglog.txt` and there is no data yet.
 <img width="546" height="816" alt="UC1-1st" src="https://github.com/user-attachments/assets/bb8ebe5c-4e15-478d-b1ac-8a3699f0584e" />
 
 > - **UC2: Walk Dog**: System logs timestamp and user.
 <img width="501" height="810" alt="UC2-UI" src="https://github.com/user-attachments/assets/666fe9a6-23e2-478a-8a1a-1227a9ebd596" />
 
-> - **UC3: View Last Activities**: Displays most recent feeding/walking time.
+> - **UC3: View Last Activities**: Displays most recent feeding/walking time.`First time` from the UI means when there is no `doglog.txt` and there is no data yet.
 <img width="607" height="675" alt="UC3-1st" src="https://github.com/user-attachments/assets/176445c5-4c35-4253-8b42-f057c31cc71f" />
 
-> - **UC4: Check If Dog Needs Food**: Calculates time difference to inform user
+> - **UC4: Check If Dog Needs Food**: Calculates time difference to inform user. `First time` from the UI means when there is no `doglog.txt` and there is no data yet.
 <img width="602" height="665" alt="UC4-1st" src="https://github.com/user-attachments/assets/65fabe4a-d89a-4409-8376-bfc4042f0d9f" />
 
-> - **UC5: View Full Log History**: Reads `doglog.txt` and formats output.
+> - **UC5: View Full Log History**: Reads `doglog.txt` and formats output. `First time` from the UI means when there is no `doglog.txt` and there is no data yet.
 <img width="581" height="663" alt="UC5-1st" src="https://github.com/user-attachments/assets/7ba0cb15-d22a-4bb2-afdf-a8e695e70ebd" />
 
 ### Architecture
