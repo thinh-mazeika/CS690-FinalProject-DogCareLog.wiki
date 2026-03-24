@@ -67,6 +67,8 @@ This document is to show how to run and use a running application.
   
  <img width="640" height="467" alt="log table" src="https://github.com/user-attachments/assets/221ad969-9898-4809-a7bd-a5a0e43afab0" />
 
+ * Click Enter to return to the main menu<br>
+
 * Use **option 6** to quit the program from the main menu<br>
 
   <img width="640" height="467" alt="exit" src="https://github.com/user-attachments/assets/a7c58a3e-4557-4fb1-b4a6-03012e3407b1" />
