@@ -7,7 +7,7 @@ This document is to show how to run and use a running application.
 
 * You will face a **menu** to pick an option<br>
 
- <img width="640" height="467" alt="menu" src="https://github.com/user-attachments/assets/c7cc0f4c-925b-41b0-93ba-db2b952de5ef" /><br>
+ <img width="640" height="467" alt="menu" src="https://github.com/user-attachments/assets/7045d47c-8c27-4fa3-a004-b6c1b2243176" />
 
 * Use **option 1** to feed dog<br>
 
@@ -41,9 +41,10 @@ This document is to show how to run and use a running application.
   * Click Enter to see the main menu<br>
 
 * Use **option 3** to view last activities<br>
-  * Application will show the details via table format:<br>
+  * Application will show the summary:<br>
 
-  <img width="640" height="467" alt="option 3" src="https://github.com/user-attachments/assets/f57bffd3-fcb7-451d-80a7-fa1771d6e06b" /><br>
+  <img width="640" height="467" alt="last-activities" src="https://github.com/user-attachments/assets/eec16278-aba7-4e78-bde9-c3235e6cb239" />
+
 
   * Click Enter to return to the main menu<br>
 
@@ -61,9 +62,14 @@ This document is to show how to run and use a running application.
 
   * Click Enter to return to the main menu<br>
 
-* Use **option 5** to quit the program from the main menu<br>
+* Use **option 5** to see the full log history<br>
+  * The application shows the full log history via a format table. The log is shorted from latest to oldest. The most recent log is highlighted in yellow.<br>
+  
+ <img width="640" height="467" alt="log table" src="https://github.com/user-attachments/assets/221ad969-9898-4809-a7bd-a5a0e43afab0" />
 
-<img width="640" height="467" alt="exit" src="https://github.com/user-attachments/assets/d32fc8d0-2678-46f7-8c77-0cf6a8f5d55e" /><br>
+* Use **option 6** to quit the program from the main menu<br>
+
+  <img width="640" height="467" alt="exit" src="https://github.com/user-attachments/assets/a7c58a3e-4557-4fb1-b4a6-03012e3407b1" />
 
   * Under any circumstances, user can **terminate** the program by typing `CTRL + C`.
 
