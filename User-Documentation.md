@@ -65,9 +65,10 @@ This document is to show how to run and use a running application.
 * Use **option 5** to see the full log history<br>
   * The application shows the full log history via a format table. The log is shorted from latest to oldest. The most recent log is highlighted in yellow.<br>
   
- <img width="640" height="467" alt="log table" src="https://github.com/user-attachments/assets/221ad969-9898-4809-a7bd-a5a0e43afab0" />
+  <img width="640" height="467" alt="log table" src="https://github.com/user-attachments/assets/221ad969-9898-4809-a7bd-a5a0e43afab0" /><br>
 
- * Click Enter to return to the main menu<br>
+  * Click Enter to return to the main menu<br>
+
 
 * Use **option 6** to quit the program from the main menu<br>
 
