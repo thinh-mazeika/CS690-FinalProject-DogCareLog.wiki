@@ -8,6 +8,13 @@ This document is about how to replicate the development environment for this pro
 * Run the following command to clone it in your local
   * `git clone https://github.com/thinh-mazeika/CS690-FinalProject-DogCareLog.git`
 
+### Testing
+* Go into the solution folder
+ * `cd DogLogProject`
+* Run the test command
+ * `dotnet test`
+ * If you can see the tests passing, you successfully have the development environment.
+
 ### Running
 * Go inside the project directory
   * `cd DogLogProject` CD into solution
