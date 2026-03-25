@@ -2,7 +2,7 @@ This document is for a semi-technical person to run and maintain the application
 
 ### Download the executable
 * Go to the latest release: https://github.com/thinh-mazeika/CS690-FinalProject-DogCareLog/releases
-* Download the executable called `DogLogProject.zip`
+* Download the executable called `DogLogProjectV2.zip`
 * Unzip it in your local
 
 ### Running the application
