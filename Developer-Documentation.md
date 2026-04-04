@@ -32,6 +32,6 @@ The repository is protected so you can not directly commit to the main branch. P
 ### Making a release
 * Inside the solution directory
   * `dotnet publish`
-  * `zip -r DogLogProject.zip *` (For release v1.0.0) and `zip -r DogLogProjectV2.zip *`(For release v2.0.0) to create the zip file of the executables
+  * `zip -r DogLogProject.zip *` (For release v1.0.0) and `zip -r DogLogProjectV2.zip *`(For release v2.0.0) and `zip -r DogLogProjectV3.zip *` (For release v3.0.0) to create the zip file of the executables
 * Create a new release in Github with the appropriate version number and notes
 
